@@ -3,7 +3,7 @@ package main;
 import java.util.Scanner;
 
 
-public class Main {
+public class Vetor {
 
 	public static void main(String[] args) {
 		
