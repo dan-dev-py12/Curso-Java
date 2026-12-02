@@ -1,8 +1,8 @@
-package main;
+package Ex;
 
 import java.util.Scanner;
 
-public class Ex03 {
+public class Ex02 {
 
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
@@ -12,8 +12,8 @@ public class Ex03 {
 		String[] nome = new String[n];
 		int[] idade = new int[n];
 		double[] altura = new double[n];
-		
 		for(int i=0; i < n; i++) {
+
 			System.out.println("Dados da " + (i+1) + "a pessoa:");
 			System.out.print("Nome: ");
 			nome[i] = sc.next();
@@ -28,6 +28,7 @@ public class Ex03 {
 		for(int i=0; i<n; i++) {
 			soma += altura[i];
 		}
+		
 		double mediaAltura = soma / n;
 		System.out.println(" ");
 		System.out.printf("Altura media das Alturas: %.2f%n", mediaAltura);
