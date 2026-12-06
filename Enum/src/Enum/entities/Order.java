@@ -1,8 +1,8 @@
-package entities;
+package Enum.entities;
 
 import java.util.Date;
 
-import entities.enums.OrderStatus;
+import Enum.entities.enums.OrderStatus;
 
 public class Order {
 	

@@ -1,9 +1,9 @@
-package application;
+package Enum.application;
 
 import java.util.Date;
 
-import entities.Order;
-import entities.enums.OrderStatus;
+import Enum.entities.Order;
+import Enum.entities.enums.OrderStatus;
 
 public class Main {
 
