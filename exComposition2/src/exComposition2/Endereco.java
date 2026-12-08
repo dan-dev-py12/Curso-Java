@@ -42,7 +42,13 @@ public class Endereco {
 		System.out.printf("Cidade: %s%n",cidade);
 		System.out.printf("Numero: %s%n",numero);
 	}
+
+	@Override
+	public String toString() {
+		return " Rua: " + rua + ", Cidade: " + cidade + ", Numero: " + numero + "";
+	}
 	
+
 	
 	
 	

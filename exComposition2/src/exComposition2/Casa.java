@@ -3,10 +3,10 @@ package exComposition2;
 public class Casa {
 
 	private String cor;
-	private String quantidadeQuartos;
+	private int quantidadeQuartos;
 	private Endereco endereco;
 	
-	public Casa(String cor, String quatidadeQuartos, Endereco endereco) {
+	public Casa(String cor, int quatidadeQuartos, Endereco endereco) {
 		this.cor = cor;
 		this.quantidadeQuartos = quatidadeQuartos;
 		this.endereco = endereco;
@@ -20,11 +20,11 @@ public class Casa {
 		this.cor = cor;
 	}
 
-	public String getQuatidadeQuartos() {
+	public int getQuatidadeQuartos() {
 		return quantidadeQuartos;
 	}
 
-	public void setQuatidadeQuartos(String quatidadeQuartos) {
+	public void setQuatidadeQuartos(int quatidadeQuartos) {
 		this.quantidadeQuartos = quatidadeQuartos;
 	}
 
