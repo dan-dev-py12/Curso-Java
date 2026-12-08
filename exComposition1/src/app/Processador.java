@@ -32,6 +32,11 @@ public class Processador {
 		System.out.printf("Velocidade em Hz: %s%n",velocidadeHz);
 		System.out.println("-----------------------------------");
 	}
+
+	@Override
+	public String toString() {
+		return " Marca: " + marca  + ", Velocidade em Hz: " + velocidadeHz + "";
+	}
 	
 	
 }
