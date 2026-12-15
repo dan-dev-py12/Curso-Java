@@ -57,17 +57,3 @@ public class Program {
 	}
 
 }
-/*2. Consulta de produtos
-Fácil
-Crie uma classe Produto com:
-- String nome
-- double preco
-- int quantidade
-No programa principal, solicite os dados de um produto.
-
-Requisitos:
-- Utilize Double.parseDouble() para o preço.
-- Utilize Integer.parseInt() para a quantidade.
-- Trate entradas inválidas.
-- Não permita preço negativo ou quantidade negativa.
-- Exiba o valor total em estoque (preço × quantidade).*/
