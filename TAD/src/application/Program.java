@@ -8,6 +8,8 @@ public class Program {
 		
 		Scanner sc = new Scanner(System.in);
 		
+		TadNum numero = new TadNum();
+		
 		while (true) {
 			System.out.println("======================================");
 			System.out.println("          Estudos do TAD Numero");
@@ -23,7 +25,7 @@ public class Program {
 			if (opc == 0) {
 				break;
 			}else if (opc == 1) {
-				System.out.println("\n\n" + TadNum.getValor() + "\n\n");
+				System.out.println("\n\n" + numero.getValor() + "\n\n");
 			}else if (opc == 2) {
 				System.out.println("forneca o novo valor: ");
 				float v = sc.nextFloat();
