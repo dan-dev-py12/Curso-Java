@@ -6,13 +6,22 @@ public class Program {
 
 	public static void main(String[] args) {
 
-		Caixa<Object> caixa = new Caixa<>();
-		caixa.adicionarConteudo("Daniel");
-		caixa.adicionarConteudo(18);
-		caixa.adicionarConteudo(120.78);
+		Caixa<String> caixaNomes = new Caixa<>();
+		caixaNomes.adicionarConteudo("Daniel");
+		caixaNomes.adicionarConteudo("Vitor");
+
+		Caixa<Integer> caixaIdades = new Caixa<>();
+		caixaIdades.adicionarConteudo(18);
+		caixaIdades.adicionarConteudo(22);
+		
+		Caixa<Double> caixaNotas = new Caixa<>();
+		caixaNotas.adicionarConteudo(9.88);
+		caixaNotas.adicionarConteudo(7.50);
 		
 		System.out.println("Conteudo na caixa: ");
-		caixa.mostraConteudo();
+		caixaNomes.mostraConteudo();
+		caixaIdades.mostraConteudo();
+		caixaNotas.mostraConteudo();
 		
 	}
 
