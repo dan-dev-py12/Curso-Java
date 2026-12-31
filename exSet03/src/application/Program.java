@@ -35,8 +35,7 @@ public class Program {
                         System.out.println("Nome não encontrado.");
                     }
                 }
-                case "4" -> System.out.println("FIM do programa");
-                default -> System.out.println("Opção inválida.");
+
             }
         } while (!op.equals("4"));
 
